@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="title desc">
+<title id="title">XSaitoKung2X — Mark, software developer</title><desc id="desc">Crimson and obsidian design with angular linework and a geometric monogram.</desc>
+<defs>
+<linearGradient id="base" x2="1" y2="1"><stop stop-color="#faf7f8"/><stop offset="1" stop-color="#f7e6ea"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#eab9c5" stop-opacity=".55"/><stop offset="1" stop-color="#eab9c5" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#e4afb9" stroke-width=".6" opacity=".38"/></pattern>
+<clipPath id="clip"><rect x="1" y="1" width="998" height="248" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1000" height="250" fill="url(#base)"/>
+<ellipse cx="825" cy="108" rx="300" ry="250" fill="url(#glow)"/>
+<rect width="1000" height="250" fill="url(#grid)" opacity=".55"/>
+<path d="M690 0L850 250M740 0L900 250M790 0L950 250M840 0L1000 250" stroke="#e4afb9" opacity=".65" fill="none"/>
+<path d="M0 224H570L600 194H704M0 233H575L605 203H695" stroke="#e4afb9" fill="none"/>
+<path d="M34 30h68M34 30v28M965 221h-68M965 221v-28" stroke="#a7193e" stroke-width="2" fill="none"/>
+<path d="M800 47L887 97V153L800 203L713 153V97Z" fill="#faf7f8" stroke="#a7193e" stroke-width="1.5"/>
+<path d="M800 59L876 103V147L800 191L724 147V103Z" fill="none" stroke="#e4afb9"/>
+<path d="M752 94h19l29 31 29-31h19l-38 41 38 41h-19l-29-31-29 31h-19l38-41z" fill="#a7193e"/>
+<path d="M796 75h8v10h-8zM796 177h8v10h-8z" fill="#8d2844"/>
+<circle cx="713" cy="125" r="3" fill="#a7193e"/><circle cx="887" cy="125" r="3" fill="#a7193e"/>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<text x="54" y="66" fill="#8d2844" font-size="12" font-weight="700" letter-spacing="3.1">SOFTWARE DEVELOPER  /  OPEN SOURCE</text>
+<text x="50" y="123" fill="#21151a" font-size="53" font-weight="800" letter-spacing="-1.8">XSaitoKung2X<tspan fill="#a7193e">.</tspan></text>
+<text x="54" y="158" fill="#65545b" font-size="19">Mark · Building software with purpose.</text>
+<text x="54" y="191" fill="#8d2844" font-size="13" letter-spacing="1.9">SYSTEMS  ·  DEVELOPER TOOLS  ·  INFRASTRUCTURE</text>
+</g>
+<rect x="1" y="1" width="998" height="248" rx="20" fill="none" stroke="#e4afb9" stroke-width="2"/>
+</g></svg>

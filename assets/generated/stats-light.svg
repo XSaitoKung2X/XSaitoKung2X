@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="174" viewBox="0 0 1000 174" role="img" aria-labelledby="title desc">
+<title id="title">Public repository overview</title><desc id="desc">Public repositories: 1; Total stars: 0; Total forks: 0; Original, non-archived: 1</desc>
+<rect x="1" y="1" width="998" height="172" rx="16" fill="#faf7f8" stroke="#e4afb9"/>
+<path d="M25 25h5v20h-5z" fill="#a7193e"/>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<text x="42" y="42" fill="#21151a" font-size="21" font-weight="700">Public repository overview</text>
+<rect x="25" y="66" width="230" height="86" rx="10" fill="#f7e6ea"/>
+<text x="40" y="91" fill="#65545b" font-size="14">Public repositories</text>
+<text x="40" y="130" fill="#a7193e" font-size="29" font-weight="700">1</text>
+<rect x="265" y="66" width="230" height="86" rx="10" fill="#f7e6ea"/>
+<text x="280" y="91" fill="#65545b" font-size="14">Total stars</text>
+<text x="280" y="130" fill="#a7193e" font-size="29" font-weight="700">0</text>
+<rect x="505" y="66" width="230" height="86" rx="10" fill="#f7e6ea"/>
+<text x="520" y="91" fill="#65545b" font-size="14">Total forks</text>
+<text x="520" y="130" fill="#a7193e" font-size="29" font-weight="700">0</text>
+<rect x="745" y="66" width="230" height="86" rx="10" fill="#f7e6ea"/>
+<text x="760" y="91" fill="#65545b" font-size="14">Original, non-archived</text>
+<text x="760" y="130" fill="#a7193e" font-size="29" font-weight="700">1</text>
+</g></svg>

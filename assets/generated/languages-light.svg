@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="119" viewBox="0 0 1000 119" role="img" aria-labelledby="title desc">
+<title id="title">Primary languages</title><desc id="desc">Rust: 1 repositories</desc>
+<rect x="1" y="1" width="998" height="117" rx="16" fill="#faf7f8" stroke="#e4afb9"/>
+<path d="M25 25h5v20h-5z" fill="#a7193e"/>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<text x="42" y="42" fill="#21151a" font-size="21" font-weight="700">Primary languages</text>
+<rect x="25.000" y="63" width="950.000" height="14" fill="#a7193e"/><rect x="25" y="95" width="12" height="12" rx="3" fill="#a7193e"/>
+<text x="45" y="106" fill="#21151a" font-size="14">Rust <tspan fill="#65545b">1 · 100.0%</tspan></text>
+</g></svg>

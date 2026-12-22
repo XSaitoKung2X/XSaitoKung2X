@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="97" viewBox="0 0 1000 97" role="img" aria-labelledby="title">
+<title id="title">Always learning. Always building.</title>
+<defs><linearGradient id="f"><stop stop-color="#09090b"/><stop offset=".5" stop-color="#181015"/><stop offset="1" stop-color="#09090b"/></linearGradient></defs>
+<rect x="1" y="1" rx="16" width="998" height="95" fill="url(#f)" stroke="#4b202c"/>
+<path d="M26 24h106l24 24h62M974 24H868l-24 24h-62M26 73h106l24-24h62M974 73H868l-24-24h-62" stroke="#4b202c" fill="none"/>
+<circle cx="218" cy="48" r="3" fill="#e04463"/><circle cx="782" cy="48" r="3" fill="#e04463"/>
+<text x="500" y="44" text-anchor="middle" fill="#fafafa" font-family="system-ui, sans-serif" font-size="21" font-weight="700">Always learning. Always building.</text>
+<text x="500" y="66" text-anchor="middle" fill="#e6a3b1" font-family="system-ui, sans-serif" font-size="12" letter-spacing="2">XSAITOKUNG2X  /  OPEN SOURCE</text>
+</svg>

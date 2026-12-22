@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="120" viewBox="0 0 1000 120" role="img" aria-labelledby="title desc">
+<title id="title">Contribution animation</title><desc id="desc">Waiting for the first successful workflow run; no contribution data has been fabricated.</desc>
+<rect x="1" y="1" width="998" height="118" rx="16" fill="#faf7f8" stroke="#e4afb9"/>
+<path d="M25 25h5v20h-5z" fill="#a7193e"/>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<text x="42" y="42" fill="#21151a" font-size="21" font-weight="700">Contribution animation</text>
+<text x="30" y="84" font-size="16" fill="#65545b">The first successful GitHub Actions run will generate the animation.</text>
+</g></svg>
