@@ -34,7 +34,7 @@ Redrawn every day from the GitHub API, without third-party stats services. Names
 
 <!-- LIVE:START -->
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/stats-dark.svg"><img src="assets/generated/stats-light.svg" alt="Active days, past year: 9. Longest streak: 4 days. Public projects: 1." width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/stats-dark.svg"><img src="assets/generated/stats-light.svg" alt="Contributions, past year: 156. Active days, past year: 10. Longest streak: 4 days. Public projects: 1." width="410"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/languages-dark.svg"><img src="assets/generated/languages-light.svg" alt="Share of public code by bytes. Rust: 82.8%, TypeScript: 11.6%, PowerShell: 1.8%, Shell: 1.8%, Other: 2.0%." width="410"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/snake-dark.svg"><img src="assets/generated/snake-light.svg" alt="Animated snake eating its way through my GitHub contribution calendar of the past year" width="824"></picture>
 </p>
