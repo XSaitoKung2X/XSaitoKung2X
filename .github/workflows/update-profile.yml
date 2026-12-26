@@ -10,6 +10,7 @@ on:
       - README.md
       - scripts/**
       - tests/**
+      - assets/art/**
       - .github/workflows/update-profile.yml
 
 permissions: {}
@@ -36,21 +37,23 @@ jobs:
           package-manager-cache: false
       - name: Test generator
         run: node --test
-      - name: Update public repository data
-        run: node scripts/update-profile.mjs
+      - name: Prepare cache
+        run: mkdir -p .cache
       - name: Generate contribution animation
         uses: Platane/snk/svg-only@v3.5.0
         with:
           github_user_name: XSaitoKung2X
           github_token: ${{ github.token }}
-          outputs: |
-            assets/generated/snake-light.svg?palette=github-light&color_snake=#a7193e&color_dots=#ebedf0,#f6cdd6,#e8879d,#c74e6d,#991b36
-            assets/generated/snake-dark.svg?palette=github-dark&color_snake=#f16b85&color_dots=#18181b,#4b1728,#7f2341,#bf3658,#f16b85
+          outputs: .cache/snake.svg
+      - name: Update public data and draw cards
+        run: node scripts/update-profile.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - name: Stage generated files
         run: |
-          mkdir -p profile-output/assets/generated
+          mkdir -p profile-output/assets
           cp README.md profile-output/
-          cp assets/generated/{stats,languages,snake}-{light,dark}.svg profile-output/assets/generated/
+          cp -r assets/branding assets/generated profile-output/assets/
           git rev-parse HEAD > profile-output/base-sha.txt
       - uses: actions/upload-artifact@v7.0.2
         with:
@@ -83,8 +86,9 @@ jobs:
             exit 1
           fi
           cp "$OUTPUT_DIR/README.md" README.md
-          cp "$OUTPUT_DIR"/assets/generated/{stats,languages,snake}-{light,dark}.svg assets/generated/
-          git add README.md assets/generated/{stats,languages,snake}-{light,dark}.svg
+          rm -rf assets/branding assets/generated
+          cp -r "$OUTPUT_DIR"/assets/branding "$OUTPUT_DIR"/assets/generated assets/
+          git add -A README.md assets/branding assets/generated
           if git diff --cached --quiet; then
             echo "No profile updates required."
             exit 0
