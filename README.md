@@ -13,7 +13,7 @@ Most of what I make is a bot, a website, a CLI or a small tool. I want it to be 
 <!-- PROJECTS:START -->
 <p align="center">
 <a href="https://github.com/XSaitoKung2X/disclaude"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-disclaude-dark.svg"><img src="assets/generated/project-disclaude-light.svg" alt="disclaude: Shows what Claude Code is doing as Discord Rich Presence, with live token metrics and a local dashboard. Private by default. Written in Rust. MIT license." width="410"></picture></a>
-<a href="https://github.com/XSaitoKung2X?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/more-dark.svg"><img src="assets/generated/more-light.svg" alt="More to come. New open-source projects land here as soon as they are ready for a public release. All repositories" width="410"></picture></a>
+<a href="https://github.com/XSaitoKung2X/tektite-pelican"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-tektite-pelican-dark.svg"><img src="assets/generated/project-tektite-pelican-light.svg" alt="tektite-pelican: Dark glass theme for the Pelican panel. It blurs and bends the light behind every surface. Written in TypeScript. MIT license." width="410"></picture></a>
 </p>
 <!-- PROJECTS:END -->
 
@@ -34,8 +34,8 @@ Redrawn every day from the GitHub API, without third-party stats services. Names
 
 <!-- LIVE:START -->
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/stats-dark.svg"><img src="assets/generated/stats-light.svg" alt="Contributions, past year: 158. Active days, past year: 10. Longest streak: 4 days. Public projects: 1." width="410"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/languages-dark.svg"><img src="assets/generated/languages-light.svg" alt="Share of public code by bytes. Rust: 82.8%, TypeScript: 11.6%, PowerShell: 1.8%, Shell: 1.8%, Other: 2.0%." width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/stats-dark.svg"><img src="assets/generated/stats-light.svg" alt="Contributions, past year: 172. Active days, past year: 11. Longest streak: 4 days. Public projects: 2." width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/languages-dark.svg"><img src="assets/generated/languages-light.svg" alt="Share of public code by bytes. Rust: 73.3%, TypeScript: 15.1%, CSS: 4.7%, PHP: 2.9%, Other: 4.1%." width="410"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/snake-dark.svg"><img src="assets/generated/snake-light.svg" alt="Animated snake eating its way through my GitHub contribution calendar of the past year" width="824"></picture>
 </p>
 <!-- LIVE:END -->
